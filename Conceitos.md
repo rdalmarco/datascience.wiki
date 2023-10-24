@@ -13,9 +13,9 @@
 * **Amplitude:** Intervalo entre menor e maior valor.
 
 ## Gráficos Utilizados:
-* Histograma: Demonstra a frequência com que algo acontece.
-* Boxplot: Demonstra os Quartis de um conjunto e também os limites inferior e superior. Valores abaixo dos inferiores e acima dos superiores são valores outliers, que denotam um acontecimento raro no conjunto. Outliers podem também ser cálculados a partir dos Quartis sem um boxplot calculando o IQR.
-* Gráfico de linhas: Demonstra evoluções ou involuções ao longo do tempo.
+* **Histograma:** Demonstra a frequência com que algo acontece.
+* **Boxplot:** Demonstra os Quartis de um conjunto e também os limites inferior e superior. Valores abaixo dos inferiores e acima dos superiores são valores outliers, que denotam um acontecimento raro no conjunto. Outliers podem também ser cálculados a partir dos Quartis sem um boxplot calculando o IQR.
+* **Gráfico de linhas:** Demonstra evoluções ou involuções ao longo do tempo.
 
 
 
