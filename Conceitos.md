@@ -1,4 +1,4 @@
-# Estatística
+# Conceitos básicos
 
 ## Populações e Amostras
 * **População:** Conjunto completo dos dados estudados.
@@ -25,6 +25,10 @@
 * **Gráfico de linhas:** Demonstra evoluções ou involuções ao longo do tempo.
 * **Gráfico de dispersão:** Demonstra a relação entre duas varíaveis, podemos chama-lás de explicativa (aquelas que afetam a resposta, geralmente eixo x) e resposta (aquelas que são medidas, geralmente eixo y). Um exemplo é uma relação de vendas e preço, onde a quantidade de vendas é a resposta e o preço a explicativa (preço aumenta vendas diminuem por exemplo).
 * **Gráfico de barras e de setores (pizza) também são bastante utilizados:**
+
+##  Diferenças Estatística e Ciencias de Dados
+* Estatística foca em tirar conclusões de uma população utilizando uma amostra.
+* Ciência de dados foca em construir modelos preditivos.
 
 
 
