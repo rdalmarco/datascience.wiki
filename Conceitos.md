@@ -2,8 +2,13 @@
 
 ## Populações e Amostras
 
+## Estatística Descritiva e Inferencial
+* **Descritiva:** Descrever as varíaveis de um conjunto de dados utilizando medidas de centralidade e dispersão.
+* **Inferencial:** Fazer a coleta, a redução, a análise e a modelagem dos dados, para depois disso fazer uma inferência para a população da qual a amostra utilizada aqui foi coletada. A modelagem dos dados aqui permite fazer-se previsões.
+
 ##  Medidas de Centralidade:
- Média Aritmética e Mediana. 
+* **Média Aritmética:** Média dos valores. 
+* **Mediana:** Valor central do conjunto ordenado.
 
 ## Medidas de Dispersão:
 * **Desvio Padrão:** Denota o destoamento dos preços em relação ao preço médio.
@@ -16,6 +21,9 @@
 * **Histograma:** Demonstra a frequência com que algo acontece.
 * **Boxplot:** Demonstra os Quartis de um conjunto e também os limites inferior e superior. Valores abaixo dos inferiores e acima dos superiores são valores outliers, que denotam um acontecimento raro no conjunto. Outliers podem também ser cálculados a partir dos Quartis sem um boxplot calculando o IQR.
 * **Gráfico de linhas:** Demonstra evoluções ou involuções ao longo do tempo.
+* **Gráfico de dispersão:** Demonstra a relação entre duas varíaveis, podemos chama-lás de explicativa (aquelas que afetam a resposta, geralmente eixo x) e resposta (aquelas que são medidas, geralmente eixo y). Um exemplo é uma relação de vendas e preço, onde a quantidade de vendas é a resposta e o preço a explicativa (preço aumenta vendas diminuem por exemplo).
+* **Gráfico de barras e de setores (pizza) também são bastante utilizados:**
+
 
 
 
