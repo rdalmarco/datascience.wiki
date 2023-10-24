@@ -1,6 +1,8 @@
 # Estatística
 
 ## Populações e Amostras
+* **População:** Conjunto completo dos dados estudados.
+* **Amostra:** Uma porção selecionada que faz parte da população. Essa porção reduzida permite fazer análises de forma ágil e inferir sobre a população total.
 
 ## Estatística Descritiva e Inferencial
 * **Descritiva:** Descrever as varíaveis de um conjunto de dados utilizando medidas de centralidade e dispersão.
