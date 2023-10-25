@@ -1,0 +1,3 @@
+## Conceito:
+
+* Independente de qual seja a distribuição original de uma variável aleatória, a distribuição de suas médias se aproxima de uma distribuição normal a medida que o tamanho n da amostra cresce. Ou seja mesmo que uma distribuição da variável aleatória não siga uma distribuição normal ou tenha uma distribuição desconhecida, a distribuição de sua média terá distribuição normal a medida que n aumenta.
