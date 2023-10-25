@@ -36,12 +36,13 @@ unitário. Logo, Média = 0, Desvio Padrão = 1.
 ![image](https://github.com/rdalmarco/datascience/assets/111667173/77c80103-68de-49df-8c32-668093a7083c)
 
 
-## Distribuição F de Fisher-snedecor - É uma distribuição positivamente assimétrica, não admite valores negativos. Geralmente utilizada para testar variâncias e depende de dois parâmetros chamados de graus de liberdade.
+## Distribuição F de Fisher-snedecor - É uma distribuição positivamente assimétrica, não admite valores negativos.
+* Geralmente utilizada para testar variâncias e depende de dois parâmetros chamados de graus de liberdade.
 
-## Distribuição T de Student - É simétrica e semelhante à curva normal padrão. Depende de um único parâmetro, que também é
-um grau de liberdade. É utilizada para testar médias.
+## Distribuição T de Student - É simétrica e semelhante à curva normal padrão.
+* Depende de um único parâmetro, que também é um grau de liberdade. É utilizada para testar médias.
 
-## Distribuição Qui-Quadrado - O quadrado de uma v.a. com distribuição normal padrão é uma Qui-Quadrado. Frequentemente utilizado para testar
-associação entre variáveis categóricas.
+## Distribuição Qui-Quadrado - O quadrado de uma v.a. com distribuição normal padrão é uma Qui-Quadrado. 
+* Frequentemente utilizado para testar associação entre variáveis categóricas.
 
 
