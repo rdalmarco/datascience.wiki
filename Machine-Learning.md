@@ -9,7 +9,6 @@
 
 ![image](https://github.com/rdalmarco/datascience/assets/111667173/451f64be-0fa2-4583-a070-a10e5df166f6)
 
-
 ## Tipos de aprendizagem
 ### Supervisionada
 * Um algoritmo de machine learning recebe dados históricos (faze de treinamento) e resulta em um modelo preditivo (fórmula matemática), esse modelo então está preparado para receber dados novos e resultar em previsões acertivas com base no treinamento. 
