@@ -1,0 +1,4 @@
+## Conceitos básicos
+* Todo projeto de ML é um projeto de Ciencia de Dados, porém nem todo projeto de Ciência de Dados é um projeto de ML. Machine Learning pode ou não ser usado dependendo do objetivo final do projeto de Data Science. 
+* Subcampo da Inteligência Artificial, ele permite dar aos computadores a habilidade de aprender sem que sejam explicitamente programados para isso.
+* Método de análise de dados que automatiza o desenvolviment ode modeos analíticos. Usando algoritmos que aprendem a partir de dados, permite que os computadores encontrem padrões ocultos sem que sejam explicitamente programados para procurar algo específico.
