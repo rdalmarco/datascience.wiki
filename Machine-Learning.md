@@ -36,3 +36,4 @@
 * É uma subcategoria de Machine Learning e também das Redes Neurais.
 * Posso ter algoritmos de Deep Learning em aprendizado Supervisionado e Não Supervisionado.
 * Alto nível de precisão.
+
