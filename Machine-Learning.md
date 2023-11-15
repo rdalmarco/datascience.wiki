@@ -40,3 +40,6 @@
 ## MLOPS
 * Definido como “uma prática de colaboração e comunicação entre Cientistas de Dados e profissionais de operações para ajudar a gerenciar o ciclo de vida de modelos de Machine Learning em produção.  
 * Envolve todo o processo para se chegar em um Modelo de Aprendizagem de Máquina que funciona da forma esperada.
+
+## Redes Neurais
+* São técnicas computacionais que apresentam um modelo matemático inspirado na estrutura neural de organismos inteligentes e que adquirem conhecimento através da experiência. Uma grande rede neural artificial pode ter centenas ou milhares de unidades de processamento, buscando "imitar" o processamento do cérebro humano.
