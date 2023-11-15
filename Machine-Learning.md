@@ -37,3 +37,6 @@
 * Posso ter algoritmos de Deep Learning em aprendizado Supervisionado e Não Supervisionado.
 * Alto nível de precisão.
 
+## MLOPS
+* Definido como “uma prática de colaboração e comunicação entre Cientistas de Dados e profissionais de operações para ajudar a gerenciar o ciclo de vida de modelos de Machine Learning em produção.  
+* Envolve todo o processo para se chegar em um Modelo de Aprendizagem de Máquina que funciona da forma esperada.
