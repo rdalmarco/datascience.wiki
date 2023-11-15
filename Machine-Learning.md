@@ -9,33 +9,31 @@
 
 ![image](https://github.com/rdalmarco/datascience/assets/111667173/451f64be-0fa2-4583-a070-a10e5df166f6)
 
-## Aprendizagem
-* Um algoritmo de machine learning recebe dados históricos (faze de treinamento) e resulta em um modelo preditivo (fórmula matemática), esse modelo então está preparado para receber dados novos e resultar em previsões acertivas com base no treinamento. 
- 
-![image](https://github.com/rdalmarco/datascience/assets/111667173/13cbad21-5ff6-4690-a156-f4e148f2be9d)
-
-* Esse processo completo destacado na imagem acima destaca o conceito de MLOPS, operação de Machine Learning, ou seja, MLOPS envolve todo o processo para se chegar em um Modelo de Aprendizagem de Máquina que funciona a forma esperada.
 
 ## Tipos de aprendizagem
-### Supervisionada: 
+### Supervisionada
+* Um algoritmo de machine learning recebe dados históricos (faze de treinamento) e resulta em um modelo preditivo (fórmula matemática), esse modelo então está preparado para receber dados novos e resultar em previsões acertivas com base no treinamento. 
 * É o tipo mais comum, fazem previsões com base em conjuntos de exemplos (dados históricos utilizados para treinar/ensinar o algoritmo). Os dados históricos são essenciais, parte fundamental para o funcionamento do algoritmo de Machine Learning. Nesse tipo de aprendizagem, os dados utilizados para treinamento devem possuir resultado final, por exemplo, Fator X + Fator Y gerou Fator Resultado. 
 * Exemplo: Entrada com dados de características clínicas de pacientes e também com o resultado/variável target (variável de saída) se ao longo da vida eles tiveram diabetes ou não querendo saber quem está mais propenso a ter diabetes. A partir dessas informações o modelo resultará em uma resposta SIM ou NÃO para a pessoa desenvolver ou não a doença.
 * Duas categorias: 
 1. Classificação: Utilizada quando se quer prever uma classe/categoria. Exemplo: Prever se um paciente vai ou não desenvolver diabetes, resposta SIM ou NÃO (essa resposta é uma classe).
 2. Regressão: Utilizada quando ser quer prever um valor númerico. Exemplo: Prever o valor de um imóvel (resposta numérica).
+ 
+![image](https://github.com/rdalmarco/datascience/assets/111667173/13cbad21-5ff6-4690-a156-f4e148f2be9d)
 
-### Não Supervisionada: 
+### Não Supervisionada
 * Nesse tipo de aprendizagem os dados históricos utilizados não precisam ter o Fator Resultado. Logo, podemos dizer que quando não tenho o resultado nos dados históricos eu não posso utilizar a aprendizagem Supervisionada, mas posso utilizar a Não Superviosionada. 
 * O algoritmo aqui parte dos dados históricos e identifica diferentes grupos dentro do mesmos (por similaridade, algoritmos de distância), esses diferentes grupos encontrados com suas diferentes características podem explicitar um resultado. 
 * Exemplo: Entrada com dados de características clínicas de pacientes procurando saber quem está mais propenso a ter diabetes (nota-se que aqui não temos o resultado/variável de saída), nesse tipo de aprendizagem o algoritmo terá como resultado diferentes grupos que possuem pacientes com características semelhantes entre si. A partir desses grupos podem ser feitas conclusões ou os mesmos podem ser utilizados para criação de labels para uso na Aprendizagem Supervisionada.
 * Muito utilizada para mineração de dados, considerando que na maioria das vezes não sei o que quero encontrar nesses dados, então o algoritmo identifica esses padrões e classifica os mesmos.
 
-### Por Reforço:
+### Por Reforço
 * Um agente é treinado em um ambiente e toma ações com base em políticas. A cada ação que maximiza o objetivo o agente recebe uma recompensa, aprendendo assim a melhor forma de chegar no objetivo. É algo similiar a tentativa e erro dos humanos.
 * Muito utilizada em robótica, games e robôs investidores.
 * Forma de aprendizado mais "complexa" do que a Supervisionada e Não Supervisionada.
 
-### Deep Learning (Aprendizado Profundo):
- * A principal técnica utilizada em aplicações de IA atuais.
- * É uma subcategoria de Machine Learning e também das Redes Neurais.
- * Posso ter algoritmos de Deep Learning em aprendizado Supervisionado e Não Supervisionado.
+### Deep Learning (Aprendizado Profundo)
+* A principal técnica utilizada em aplicações de IA atuais.
+* É uma subcategoria de Machine Learning e também das Redes Neurais.
+* Posso ter algoritmos de Deep Learning em aprendizado Supervisionado e Não Supervisionado.
+* Alto nível de precisão.
