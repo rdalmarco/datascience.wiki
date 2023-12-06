@@ -15,4 +15,24 @@
 
 * Microsoft Azure: Plataforma de computação em nuvem da Microsoft, com serviços como Azure Storage para armazenamento e acesso fácil a grandes volumes de dados; Azure HDInsight para execução de clusters do Hadoop; Azure Stream Analytics para análise de dados em tempo real; e Power BI para visualização de dados com criação de relatórios e painéis interativos. 
 
+## Metadados
+* O que são: informações adicionais que descrevem os dados, permitindo que eles sejam localizados, compartilhados e usados de maneira precisa e eficiente.
+
+* Metadados descritivos: apresentam informações sobre o conteúdo, contexto e estrutura dos dados, como título, autor, data, assunto, formato, linguagem, palavras-chave e afins.
+
+* Metadados estruturais: apresentam a organização dos dados em um conjunto ou coleção, como campos, tabelas, arquivos, relacionamentos, hierarquias e afins. 
+
+* Metadados administrativos: registram as informações sobre a origem, propriedade, licença, direito autoral, segurança, privacidade, acesso, entre outros aspectos impactam a gestão e a governança de dados.
+
+* Metadados técnicos: apresentam as características técnicas dos dados, como resolução, qualidade, precisão, escala, referência espacial, tempo e afins.
+
+## Repositórios centralizados de dados
+* Data Lakes: São repositórios centralizados de dados que armazenam grandes volumes de dados brutos, estruturados, semiestruturados e não estruturados. Eles permitem a integração de dados de diversas fontes sem a necessidade de transformação prévia. 
+
+* Data Warehouse: Repositório central que armazena grandes quantidades de dados históricos e atualizados de diferentes fontes dentro de uma organização. É usado para análises e tomada de decisões estratégicas, seguindo uma arquitetura dimensional com dados organizados em fatos e dimensões.
+
+### Enquanto o Data Lake oferece mais flexibilidade de armazenamento, o Data Warehouse é mais focado em análises e tem uma estrutura mais organizada.
+
+![image](https://github.com/rdalmarco/datascience/assets/111667173/9cf6be8f-8ad1-4d29-a579-6936a480abb9)
+![image](https://github.com/rdalmarco/datascience/assets/111667173/6b741abb-32e4-4359-963e-d50050d5bb6a)
 
