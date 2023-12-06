@@ -31,8 +31,40 @@
 
 * Data Warehouse: Repositório central que armazena grandes quantidades de dados históricos e atualizados de diferentes fontes dentro de uma organização. É usado para análises e tomada de decisões estratégicas, seguindo uma arquitetura dimensional com dados organizados em fatos e dimensões.
 
-### Enquanto o Data Lake oferece mais flexibilidade de armazenamento, o Data Warehouse é mais focado em análises e tem uma estrutura mais organizada.
+* Enquanto o Data Lake oferece mais flexibilidade de armazenamento, o Data Warehouse é mais focado em análises e tem uma estrutura mais organizada.
 
 ![image](https://github.com/rdalmarco/datascience/assets/111667173/9cf6be8f-8ad1-4d29-a579-6936a480abb9)
 ![image](https://github.com/rdalmarco/datascience/assets/111667173/6b741abb-32e4-4359-963e-d50050d5bb6a)
 
+## Tipos de Agrupamentos de Dados em Big Data
+
+* Modelos de conectividade: É uma técnica que busca identificar grupos ou clusters de dados com base nas relações e proximidade entre eles. Esses modelos são estruturados levando em consideração a proximidade dos dados no espaço em que estão inseridos. Dessa forma, os dados que estão mais próximos no espaço apresentam maior similaridade entre si, em contraste com aqueles que estão distantes. Os modelos de conectividade podem ser baseados em grafos ou vizinhanças.
+
+* Modelos de Centróide: Os modelos de centróide são um tipo de algoritmo de clustering em que a similaridade entre os pontos de dados é definida pela proximidade desses pontos aos centróides (centro geométricos) dos clusters. Esses modelos visam identificar centróides que sejam representativos dos clusters e buscam encontrar o número ideal de clusters para o conjunto de dados. 
+
+* Modelos de Distribuição: Os modelos de distribuição são utilizados para calcular a probabilidade de um elemento pertencer a um grupo ou não. Eles formam agrupamentos com base na probabilidade de que todos os pontos em um cluster tenham sido gerados por uma determinada distribuição de probabilidade.  
+
+* Modelos de Densidade: Os modelos de densidade são ferramentas utilizadas para analisar e entender a distribuição de probabilidade de uma variável aleatória. Esses modelos são úteis em várias áreas, tais como estatística, física, engenharia, economia, entre outras. 
+
+## Processo de Extração e Transformação de Dados
+* Conjunto de tarefas realizadas nos dados brutos obtidos de diferentes fontes, visando a limpeza, normalização, integração e enriquecimento dos dados
+
+* ETL: Em português, Extrair, Transformar e Carregar, é uma metodologia que automatiza as tarefas relacionadas com a transformação de dados para um formato adequado para análise e, na sequência, possibilita carregá-los em um sistema de armazenamento de dados (tais como Data Lake, Data Warehouse ou banco de dados NoSQL). No contexto do ETL, insere-se o processo de curadoria de dados de várias fontes, a fim de consolidar os dados formatados em um banco de dados unificado e, com isso, conduzir o carregamento dos dados transformados em um novo ambient. A transformação digital é fator chave na integração de dados de múltiplas fontes, tornando as técnicas de limpeza de dados e correção de erros questões essenciais para assegurar a qualidade dos dados.
+
+* ETL x ELT: O ETL é o processo tradicional de transformação de dados, na ordem nas seguintes etapas: extração, transformação e carregamento dos dados.  Esse está mais alinhado para as organizações que necessitam integrar dados estruturados de fontes diferentes em um Data Warehouse para análise de negócios. O ETL tem mais efetividade quando os dados precisam ser limpos, organizados e transformados antes de serem armazenados em um Data Warehouse.
+Já o ELT é mais adequado para organizações que precisam lidar com grandes volumes de dados estruturados e não estruturados em ambientes de Big Data. O ELT possibilita a captura de dados brutos em seu formato original, sem a necessidade de transformação imediata. Com isso, permite que as organizações explorem os dados não estruturados em seus formatos originais, como textos, imagens e vídeos. Possibilita que os usuários manipulem dados em tempo real, sem a necessidade de esperar por longos períodos de processamento e transformação.
+
+![image](https://github.com/rdalmarco/datascience/assets/111667173/8d5222e4-af1b-41b6-b6f4-1f93019cdcbb)
+
+## Modelos de Programação
+
+* Map Reduce: Modelo de programação distribuída que permite processar grandes volumes de dados de forma eficiente e escalável. Ele foi desenvolvido pela Google para processar grandes conjuntos de dados em clusters de computadores, dividindo-os em tarefas menores e paralelizando o processamento em vários nós do cluster.O Map Reduce possui duas etapas:
+1. A primeira etapa é a função Map, responsável por realizar o processamento paralelo dos dados. Ela recebe uma lista de pares (chave, valor) e aplica uma função a cada elemento da lista, gerando uma nova lista de pares (chave, valor). Cada elemento da nova lista é mapeado para uma chave específica e enviado para um dos nós do cluster para processamento posterior. Etapa que divide os dados em pequenos subconjuntos e os distribui para os nós do cluster. 
+
+2. A segunda etapa é a função Reduce, responsável por agregar os resultados parciais gerados pela função Map. Ela recebe uma lista de pares (chave, lista de valores) e aplica uma função a cada elemento da lista, gerando um resultado final. Essa função é aplicada a cada chave em paralelo, permitindo que o processamento seja realizado de forma escalável e eficiente. Etapa que agrega os resultados parciais obtidos no mapeamento.
+
+Esse modelo é amplamente utilizado em aplicações de Big Data, como análise de dados, mineração de dados e processamento de logs. Ele é especialmente útil para processar grandes quantidades de dados não estruturados, como textos, imagens e vídeos. Exemplo de uso: As organizações que possuem sensores em seus equipamentos, como medidores de energia, podem usar o MapReduce para analisar grandes volumes de dados de sensores, identificando padrões e insights valiosos para otimizar a eficiência operacional e economizar custos. 
+
+* ElasticSearch: É um mecanismo de busca e análise de dados distribuído, utilizando o conceito de índices para organizar os dados, permitindo a realização de buscas de textos completos, em grandes volumes de dados e em tempo real.
+
+![image](https://github.com/rdalmarco/datascience/assets/111667173/10e93e17-5ee3-4035-ab2a-418c18d09cb9)
