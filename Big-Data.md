@@ -68,3 +68,25 @@ Esse modelo é amplamente utilizado em aplicações de Big Data, como análise d
 * ElasticSearch: É um mecanismo de busca e análise de dados distribuído, utilizando o conceito de índices para organizar os dados, permitindo a realização de buscas de textos completos, em grandes volumes de dados e em tempo real.
 
 ![image](https://github.com/rdalmarco/datascience/assets/111667173/10e93e17-5ee3-4035-ab2a-418c18d09cb9)
+
+## Mineração de Dados
+
+* Processo de extrair conhecimento útil e compreensível a partir de grandes conjuntos de dados. Esse processo busca identificar padrões, tendências e correlações nos dados, e utilizar essas informações para criar modelos preditivos e tomar decisões baseadas em dados.
+
+* A mineração de dados pode ser dividida em várias etapas, como seleção de dados, pré-processamento, transformação, mineração, avaliação e interpretação.
+
+![image](https://github.com/rdalmarco/datascience/assets/111667173/d9d5f813-eca3-4694-9b6b-9f23095aa866)
+
+## Fluxo de dados
+
+*  São a maneira como as informações são transmitidas de uma fonte para outra em um sistema de coleta e processamento de dados. Eles descrevem o caminho que os dados percorrem desde a origem até o destino, e podem ser usados em diversas aplicações, incluindo análise de dados e tomada de decisões. 
+
+*  Os fluxos de dados são importantes porque permitem a coleta, processamento e análise contínuos de dados em tempo real ou quase em tempo real.
+
+* Os fluxos de dados são conhecidos como pipelines. Um pipeline de dados representa uma sequência pré-definida de tarefas de processamento de dados. Caso os dados não estejam carregados nas plataformas de dados, eles serão inseridos no início do pipeline. Os pipelines permitem que dados fluam de/para um Data Warehouse, um Data Lake, um banco de dados analítico, sistema datacêntrico qualquer ou mesmo sejam utilizados como elementos do processo de mineração de dados. 
+
+Em geral, os pipelines de dados são compostos por três elementos principais: fonte de dados, tarefas de processamento de dados e destino para os dados, que pode ser referenciado como de coletor. 
+
+* Exemplo de gráfico de fluxo de dados:
+![image](https://github.com/rdalmarco/datascience/assets/111667173/036d9512-87e1-4fe1-8165-9e3fb5c1830a)
+
